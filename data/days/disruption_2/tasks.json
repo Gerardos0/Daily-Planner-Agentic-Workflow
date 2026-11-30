@@ -1,0 +1,18 @@
+[
+  {
+    "id": "t1",
+    "title": "Investigate flaky test",
+    "priority": 1,
+    "est_minutes": 45,
+    "deadline": "18:00",
+    "notes": ""
+  },
+  {
+    "id": "t2",
+    "title": "Reply to release thread",
+    "priority": 2,
+    "est_minutes": 20,
+    "deadline": null,
+    "notes": ""
+  }
+]

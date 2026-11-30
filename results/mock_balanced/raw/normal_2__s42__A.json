@@ -1,0 +1,56 @@
+{
+ "label": "single_prompt",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "08:00",
+   "end": "09:30",
+   "title": "Write methods section",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "by priority"
+  },
+  {
+   "start": "11:00",
+   "end": "11:45",
+   "title": "Respond to reviewer comments",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "by priority"
+  },
+  {
+   "start": "09:30",
+   "end": "09:50",
+   "title": "Update project board",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "by priority"
+  },
+  {
+   "start": "11:45",
+   "end": "12:15",
+   "title": "Plan next week",
+   "kind": "task",
+   "task_id": "t4",
+   "reason": "by priority"
+  }
+ ],
+ "decisions": [],
+ "proposals": [],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 1,
+ "runtime_s": 0.0028258999809622765,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "single_prompt",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 429,
+   "completion_tokens": 141
+  }
+ ]
+}

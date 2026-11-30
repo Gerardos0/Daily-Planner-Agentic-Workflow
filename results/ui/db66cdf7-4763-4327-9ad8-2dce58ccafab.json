@@ -1,0 +1,790 @@
+{
+  "result": {
+    "plan_id": "db66cdf7-4763-4327-9ad8-2dce58ccafab",
+    "snapshot": {
+      "date": "2026-12-01",
+      "now": "14:10",
+      "mode": "balanced"
+    },
+    "blocks": [
+      {
+        "start": "08:00",
+        "end": "08:45",
+        "title": "Revise timeline for client",
+        "kind": "task",
+        "task_id": "t1",
+        "reason": "priority 1, due 17:30",
+        "id": "b01",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "08:45",
+        "end": "09:30",
+        "title": "Review pull requests",
+        "kind": "task",
+        "task_id": "t3",
+        "reason": "priority 2",
+        "id": "b02",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "09:30",
+        "end": "10:30",
+        "title": "Sprint review",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b03",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m1",
+        "persona": ""
+      },
+      {
+        "start": "10:30",
+        "end": "11:30",
+        "title": "Design sync",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b04",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m2",
+        "persona": ""
+      },
+      {
+        "start": "11:30",
+        "end": "12:30",
+        "title": "Client call",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b05",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m3",
+        "persona": ""
+      },
+      {
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Lunch",
+        "kind": "lunch",
+        "task_id": null,
+        "reason": "protect the meal window",
+        "id": "b06",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Capstone workshop",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b07",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m4",
+        "persona": ""
+      },
+      {
+        "start": "15:00",
+        "end": "15:15",
+        "title": "Decompression buffer",
+        "kind": "buffer",
+        "task_id": null,
+        "reason": "after 120 min meeting/run",
+        "id": "b08",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:15",
+        "end": "15:30",
+        "title": "Reply to Alex Morgan (teams)",
+        "kind": "reply",
+        "task_id": null,
+        "reason": "high-urgency mention needs a prompt answer",
+        "id": "b09",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:30",
+        "end": "16:30",
+        "title": "Write capstone README",
+        "kind": "task",
+        "task_id": "t2",
+        "reason": "priority 2",
+        "id": "b10",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "16:30",
+        "end": "18:00",
+        "title": "Deep work block",
+        "kind": "focus",
+        "task_id": null,
+        "reason": "largest free window",
+        "id": "b11",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      }
+    ],
+    "decisions": [
+      {
+        "topic": "work 'Reply to Alex Morgan (teams)' vs mental_health 'Decompression buffer' at 15:00",
+        "chosen": "mental_health: 'Decompression buffer' keeps 15:00-15:15",
+        "overruled": [
+          "work"
+        ],
+        "rationale": "balanced mode weights: mental_health x1.0 outranks work x1.0 for these blocks",
+        "effect": "'Reply to Alex Morgan (teams)' moved 15:00->15:15"
+      },
+      {
+        "topic": "work 'Write capstone README' vs work 'Reply to Alex Morgan (teams)' at 15:15",
+        "chosen": "work: 'Reply to Alex Morgan (teams)' keeps 15:15-15:30",
+        "overruled": [
+          "work"
+        ],
+        "rationale": "balanced mode weights: work x1.0 outranks work x1.0 for these blocks",
+        "effect": "'Write capstone README' moved 15:15->15:30"
+      },
+      {
+        "topic": "productivity 'Deep work block' vs mental_health 'Decompression buffer' at 15:00",
+        "chosen": "mental_health: 'Decompression buffer' keeps 15:00-15:15",
+        "overruled": [
+          "productivity"
+        ],
+        "rationale": "balanced mode weights: mental_health x1.0 outranks productivity x1.0 for these blocks",
+        "effect": "'Deep work block' moved 15:00->16:30"
+      },
+      {
+        "topic": "'Update expense sheet' has no room today",
+        "chosen": "drop/defer",
+        "overruled": [
+          "work"
+        ],
+        "rationale": "no free window long enough after higher-ranked items",
+        "effect": "'Update expense sheet' deferred"
+      },
+      {
+        "topic": "'Batch emails and messages' has no room today",
+        "chosen": "drop/defer",
+        "overruled": [
+          "productivity"
+        ],
+        "rationale": "no free window long enough after higher-ranked items",
+        "effect": "'Batch emails and messages' deferred"
+      },
+      {
+        "topic": "'Movement break' has no room today",
+        "chosen": "drop/defer",
+        "overruled": [
+          "physical_health"
+        ],
+        "rationale": "no free window long enough after higher-ranked items",
+        "effect": "'Movement break' deferred"
+      }
+    ],
+    "issues_before": [],
+    "issues_after": [],
+    "repair_passes": 0,
+    "fallback_used": false,
+    "warnings": [],
+    "llm_calls": 5,
+    "runtime_s": 0.03144539997447282,
+    "backend": "mock",
+    "mock": true,
+    "day_id": "demo_disruption",
+    "diff": {
+      "added": [
+        {
+          "start": "15:15",
+          "end": "15:30",
+          "title": "Reply to Alex Morgan (teams)",
+          "kind": "reply",
+          "task_id": null,
+          "reason": "high-urgency mention needs a prompt answer",
+          "id": "b09",
+          "fixed": false,
+          "locked": false,
+          "ref_id": null,
+          "persona": ""
+        }
+      ],
+      "removed": [
+        {
+          "start": "17:45",
+          "end": "18:00",
+          "title": "Movement break",
+          "kind": "break",
+          "task_id": null,
+          "reason": "avoid long sedentary stretch",
+          "id": "b11",
+          "fixed": false,
+          "locked": false,
+          "ref_id": null,
+          "persona": ""
+        }
+      ],
+      "moved": [
+        [
+          {
+            "start": "15:15",
+            "end": "16:15",
+            "title": "Write capstone README",
+            "kind": "task",
+            "task_id": "t2",
+            "reason": "priority 2",
+            "id": "b09",
+            "fixed": false,
+            "locked": false,
+            "ref_id": null,
+            "persona": ""
+          },
+          {
+            "start": "15:30",
+            "end": "16:30",
+            "title": "Write capstone README",
+            "kind": "task",
+            "task_id": "t2",
+            "reason": "priority 2",
+            "id": "b10",
+            "fixed": false,
+            "locked": false,
+            "ref_id": null,
+            "persona": ""
+          }
+        ],
+        [
+          {
+            "start": "16:15",
+            "end": "17:45",
+            "title": "Deep work block",
+            "kind": "focus",
+            "task_id": null,
+            "reason": "largest free window",
+            "id": "b10",
+            "fixed": false,
+            "locked": false,
+            "ref_id": null,
+            "persona": ""
+          },
+          {
+            "start": "16:30",
+            "end": "18:00",
+            "title": "Deep work block",
+            "kind": "focus",
+            "task_id": null,
+            "reason": "largest free window",
+            "id": "b11",
+            "fixed": false,
+            "locked": false,
+            "ref_id": null,
+            "persona": ""
+          }
+        ]
+      ]
+    }
+  },
+  "snapshot": {
+    "day_id": "demo_disruption",
+    "date": "2026-12-01",
+    "now": "14:10",
+    "mode": "balanced",
+    "prefs": {
+      "day_start": "08:00",
+      "day_end": "18:00",
+      "lunch_start": "11:30",
+      "lunch_end": "14:00",
+      "lunch_min": 30,
+      "buffer_min": 15,
+      "meeting_run_threshold_min": 180,
+      "movement_min": 10,
+      "focus_block_min": 90,
+      "min_block_min": 15,
+      "max_blocks_per_persona": 5,
+      "back_to_back_gap_min": 10
+    },
+    "calendar": [
+      {
+        "id": "m1",
+        "title": "Sprint review",
+        "start": "09:30",
+        "end": "10:30"
+      },
+      {
+        "id": "m2",
+        "title": "Design sync",
+        "start": "10:30",
+        "end": "11:30"
+      },
+      {
+        "id": "m3",
+        "title": "Client call",
+        "start": "11:30",
+        "end": "12:30"
+      },
+      {
+        "id": "m4",
+        "title": "Capstone workshop",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "t2",
+        "title": "Write capstone README",
+        "priority": 2,
+        "est_minutes": 60,
+        "deadline": null,
+        "notes": ""
+      },
+      {
+        "id": "t4",
+        "title": "Update expense sheet",
+        "priority": 3,
+        "est_minutes": 20,
+        "deadline": null,
+        "notes": ""
+      }
+    ],
+    "emails": [
+      {
+        "id": "e4",
+        "sender": "Teammate Sam",
+        "subject": "Draft comments",
+        "snippet": "Left a few comments in the shared draft.",
+        "timestamp": "2026-12-01T06:00:00",
+        "important": true
+      },
+      {
+        "id": "e1",
+        "sender": "Dr. Rivera",
+        "subject": "Quick question on chapter 3",
+        "snippet": "Can you send the revised figures when you get a chance?",
+        "timestamp": "2026-12-01T03:00:00",
+        "important": true
+      },
+      {
+        "id": "e2",
+        "sender": "Registrar",
+        "subject": "Form reminder",
+        "snippet": "Your enrollment form is due next week.",
+        "timestamp": "2026-12-01T00:00:00",
+        "important": false
+      },
+      {
+        "id": "e3",
+        "sender": "Lab list",
+        "subject": "Seminar Friday",
+        "snippet": "Pizza provided. RSVP by Thursday.",
+        "timestamp": "2026-12-01T00:00:00",
+        "important": false
+      }
+    ],
+    "notifications": [
+      {
+        "id": "n1",
+        "source": "instagram",
+        "sender": "campus_events",
+        "urgency": "low",
+        "timestamp": "2026-12-01T06:30:00",
+        "summary": "New story from campus_events"
+      },
+      {
+        "id": "n2",
+        "source": "teams",
+        "sender": "Group chat",
+        "urgency": "low",
+        "timestamp": "2026-12-01T05:30:00",
+        "summary": "Lunch plans anyone?"
+      },
+      {
+        "id": "3e6058e8-8237-4f03-a06e-27a6cb793959",
+        "source": "teams",
+        "sender": "Alex Morgan",
+        "urgency": "high",
+        "timestamp": "2026-12-01T14:10:00",
+        "summary": "Can you send the client summary?"
+      }
+    ],
+    "warnings": [],
+    "locked_blocks": [
+      {
+        "start": "08:00",
+        "end": "08:45",
+        "title": "Revise timeline for client",
+        "kind": "task",
+        "task_id": "t1",
+        "reason": "priority 1, due 17:30",
+        "id": "b01",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "08:45",
+        "end": "09:30",
+        "title": "Review pull requests",
+        "kind": "task",
+        "task_id": "t3",
+        "reason": "priority 2",
+        "id": "b02",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Lunch",
+        "kind": "lunch",
+        "task_id": null,
+        "reason": "protect the meal window",
+        "id": "b06",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      }
+    ]
+  },
+  "plan": {
+    "mode": "balanced",
+    "blocks": [
+      {
+        "start": "08:00",
+        "end": "08:45",
+        "title": "Revise timeline for client",
+        "kind": "task",
+        "task_id": "t1",
+        "reason": "priority 1, due 17:30",
+        "id": "b01",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "08:45",
+        "end": "09:30",
+        "title": "Review pull requests",
+        "kind": "task",
+        "task_id": "t3",
+        "reason": "priority 2",
+        "id": "b02",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "09:30",
+        "end": "10:30",
+        "title": "Sprint review",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b03",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m1",
+        "persona": ""
+      },
+      {
+        "start": "10:30",
+        "end": "11:30",
+        "title": "Design sync",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b04",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m2",
+        "persona": ""
+      },
+      {
+        "start": "11:30",
+        "end": "12:30",
+        "title": "Client call",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b05",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m3",
+        "persona": ""
+      },
+      {
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Lunch",
+        "kind": "lunch",
+        "task_id": null,
+        "reason": "protect the meal window",
+        "id": "b06",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Capstone workshop",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b07",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m4",
+        "persona": ""
+      },
+      {
+        "start": "15:00",
+        "end": "15:15",
+        "title": "Decompression buffer",
+        "kind": "buffer",
+        "task_id": null,
+        "reason": "after 120 min meeting/run",
+        "id": "b08",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:15",
+        "end": "15:30",
+        "title": "Reply to Alex Morgan (teams)",
+        "kind": "reply",
+        "task_id": null,
+        "reason": "high-urgency mention needs a prompt answer",
+        "id": "b09",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:30",
+        "end": "16:30",
+        "title": "Write capstone README",
+        "kind": "task",
+        "task_id": "t2",
+        "reason": "priority 2",
+        "id": "b10",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "16:30",
+        "end": "18:00",
+        "title": "Deep work block",
+        "kind": "focus",
+        "task_id": null,
+        "reason": "largest free window",
+        "id": "b11",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      }
+    ],
+    "decisions": [
+      {
+        "topic": "work 'Reply to Alex Morgan (teams)' vs mental_health 'Decompression buffer' at 15:00",
+        "chosen": "mental_health: 'Decompression buffer' keeps 15:00-15:15",
+        "overruled": [
+          "work"
+        ],
+        "rationale": "balanced mode weights: mental_health x1.0 outranks work x1.0 for these blocks",
+        "effect": "'Reply to Alex Morgan (teams)' moved 15:00->15:15"
+      },
+      {
+        "topic": "work 'Write capstone README' vs work 'Reply to Alex Morgan (teams)' at 15:15",
+        "chosen": "work: 'Reply to Alex Morgan (teams)' keeps 15:15-15:30",
+        "overruled": [
+          "work"
+        ],
+        "rationale": "balanced mode weights: work x1.0 outranks work x1.0 for these blocks",
+        "effect": "'Write capstone README' moved 15:15->15:30"
+      },
+      {
+        "topic": "productivity 'Deep work block' vs mental_health 'Decompression buffer' at 15:00",
+        "chosen": "mental_health: 'Decompression buffer' keeps 15:00-15:15",
+        "overruled": [
+          "productivity"
+        ],
+        "rationale": "balanced mode weights: mental_health x1.0 outranks productivity x1.0 for these blocks",
+        "effect": "'Deep work block' moved 15:00->16:30"
+      },
+      {
+        "topic": "'Update expense sheet' has no room today",
+        "chosen": "drop/defer",
+        "overruled": [
+          "work"
+        ],
+        "rationale": "no free window long enough after higher-ranked items",
+        "effect": "'Update expense sheet' deferred"
+      },
+      {
+        "topic": "'Batch emails and messages' has no room today",
+        "chosen": "drop/defer",
+        "overruled": [
+          "productivity"
+        ],
+        "rationale": "no free window long enough after higher-ranked items",
+        "effect": "'Batch emails and messages' deferred"
+      },
+      {
+        "topic": "'Movement break' has no room today",
+        "chosen": "drop/defer",
+        "overruled": [
+          "physical_health"
+        ],
+        "rationale": "no free window long enough after higher-ranked items",
+        "effect": "'Movement break' deferred"
+      }
+    ],
+    "proposals": [
+      {
+        "persona": "work",
+        "proposed_blocks": [
+          {
+            "start": "15:00",
+            "end": "15:15",
+            "title": "Reply to Alex Morgan (teams)",
+            "kind": "reply",
+            "task_id": null,
+            "reason": "high-urgency mention needs a prompt answer"
+          },
+          {
+            "start": "15:15",
+            "end": "16:15",
+            "title": "Write capstone README",
+            "kind": "task",
+            "task_id": "t2",
+            "reason": "priority 2"
+          },
+          {
+            "start": "16:15",
+            "end": "16:35",
+            "title": "Update expense sheet",
+            "kind": "task",
+            "task_id": "t4",
+            "reason": "priority 3"
+          }
+        ],
+        "priority_score": 8.0,
+        "warnings": [],
+        "non_negotiables": [
+          "answer urgent mention today"
+        ]
+      },
+      {
+        "persona": "productivity",
+        "proposed_blocks": [
+          {
+            "start": "15:00",
+            "end": "16:30",
+            "title": "Deep work block",
+            "kind": "focus",
+            "task_id": null,
+            "reason": "largest free window"
+          },
+          {
+            "start": "16:30",
+            "end": "17:00",
+            "title": "Batch emails and messages",
+            "kind": "admin",
+            "task_id": null,
+            "reason": "one admin block limits context switching"
+          }
+        ],
+        "priority_score": 5.0,
+        "warnings": [],
+        "non_negotiables": []
+      },
+      {
+        "persona": "mental_health",
+        "proposed_blocks": [
+          {
+            "start": "15:00",
+            "end": "15:15",
+            "title": "Decompression buffer",
+            "kind": "buffer",
+            "task_id": null,
+            "reason": "after 120 min meeting/run"
+          }
+        ],
+        "priority_score": 8.0,
+        "warnings": [
+          "180 min of back-to-back meetings ending 12:30"
+        ],
+        "non_negotiables": [
+          "hard stop at 18:00",
+          "recovery after long meeting runs"
+        ]
+      },
+      {
+        "persona": "physical_health",
+        "proposed_blocks": [
+          {
+            "start": "15:00",
+            "end": "15:15",
+            "title": "Movement break",
+            "kind": "break",
+            "task_id": null,
+            "reason": "avoid long sedentary stretch"
+          }
+        ],
+        "priority_score": 5.0,
+        "warnings": [],
+        "non_negotiables": [
+          "lunch in window"
+        ]
+      }
+    ],
+    "issues_before": [],
+    "issues_after": [],
+    "repair_passes": 0,
+    "fallback_used": false,
+    "fallback_log": [],
+    "repair_log": [],
+    "warnings": [],
+    "llm_calls": 5,
+    "generation_runtime_s": 0.029397199978120625,
+    "repair_runtime_s": 0.0020481999963521957
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "title": "Write exam draft",
+    "priority": 1,
+    "est_minutes": 150,
+    "deadline": "17:00",
+    "notes": ""
+  },
+  {
+    "id": "t2",
+    "title": "Review thesis chapter",
+    "priority": 1,
+    "est_minutes": 60,
+    "deadline": "14:00",
+    "notes": ""
+  },
+  {
+    "id": "t3",
+    "title": "Clean inbox",
+    "priority": 3,
+    "est_minutes": 20,
+    "deadline": null,
+    "notes": ""
+  }
+]

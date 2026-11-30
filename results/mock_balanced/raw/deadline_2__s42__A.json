@@ -1,0 +1,48 @@
+{
+ "label": "single_prompt",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "09:00",
+   "end": "10:00",
+   "title": "Review thesis chapter",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "by priority"
+  },
+  {
+   "start": "12:00",
+   "end": "14:30",
+   "title": "Write exam draft",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "by priority"
+  },
+  {
+   "start": "10:00",
+   "end": "10:20",
+   "title": "Clean inbox",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "by priority"
+  }
+ ],
+ "decisions": [],
+ "proposals": [],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 1,
+ "runtime_s": 0.008848299970850348,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "single_prompt",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 436,
+   "completion_tokens": 105
+  }
+ ]
+}

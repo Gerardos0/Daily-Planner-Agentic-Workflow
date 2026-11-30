@@ -1,0 +1,34 @@
+[
+  {
+    "id": "t1",
+    "title": "Write methods section",
+    "priority": 2,
+    "est_minutes": 90,
+    "deadline": null,
+    "notes": ""
+  },
+  {
+    "id": "t2",
+    "title": "Respond to reviewer comments",
+    "priority": 2,
+    "est_minutes": 45,
+    "deadline": null,
+    "notes": ""
+  },
+  {
+    "id": "t3",
+    "title": "Update project board",
+    "priority": 3,
+    "est_minutes": 20,
+    "deadline": null,
+    "notes": ""
+  },
+  {
+    "id": "t4",
+    "title": "Plan next week",
+    "priority": 3,
+    "est_minutes": 30,
+    "deadline": null,
+    "notes": ""
+  }
+]

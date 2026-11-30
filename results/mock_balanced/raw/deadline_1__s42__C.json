@@ -1,0 +1,274 @@
+{
+ "label": "council",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "11:30",
+   "end": "12:15",
+   "title": "Lunch",
+   "kind": "lunch",
+   "task_id": null,
+   "reason": "protect the meal window"
+  },
+  {
+   "start": "08:30",
+   "end": "10:00",
+   "title": "Submit conference report",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "priority 1, due 12:00"
+  },
+  {
+   "start": "10:30",
+   "end": "11:00",
+   "title": "Submit conference report",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "priority 1, due 12:00"
+  },
+  {
+   "start": "12:15",
+   "end": "13:45",
+   "title": "Finish grant budget",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "priority 1, due 16:30"
+  },
+  {
+   "start": "15:00",
+   "end": "16:30",
+   "title": "Deep work block",
+   "kind": "focus",
+   "task_id": null,
+   "reason": "largest free window"
+  },
+  {
+   "start": "13:45",
+   "end": "14:00",
+   "title": "Email advisor",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "priority 3"
+  },
+  {
+   "start": "16:30",
+   "end": "17:00",
+   "title": "Batch emails and messages",
+   "kind": "admin",
+   "task_id": null,
+   "reason": "one admin block limits context switching"
+  },
+  {
+   "start": "17:00",
+   "end": "17:15",
+   "title": "Movement break",
+   "kind": "break",
+   "task_id": null,
+   "reason": "avoid long sedentary stretch"
+  }
+ ],
+ "decisions": [
+  {
+   "topic": "work 'Finish grant budget' vs physical_health 'Lunch' at 11:00",
+   "chosen": "physical_health: 'Lunch' keeps 11:30-12:15",
+   "overruled": [
+    "work"
+   ],
+   "rationale": "balanced mode weights: physical_health x1.0 outranks work x1.0 for these blocks",
+   "effect": "'Finish grant budget' moved 11:00->12:15"
+  },
+  {
+   "topic": "productivity 'Deep work block' vs physical_health 'Lunch' at 10:30",
+   "chosen": "physical_health: 'Lunch' keeps 11:30-12:15",
+   "overruled": [
+    "productivity"
+   ],
+   "rationale": "balanced mode weights: physical_health x1.0 outranks productivity x1.0 for these blocks",
+   "effect": "'Deep work block' moved 10:30->15:00"
+  },
+  {
+   "topic": "work 'Email advisor' vs work 'Finish grant budget' at 12:30",
+   "chosen": "work: 'Finish grant budget' keeps 12:15-13:45",
+   "overruled": [
+    "work"
+   ],
+   "rationale": "balanced mode weights: work x1.0 outranks work x1.0 for these blocks",
+   "effect": "'Email advisor' moved 12:30->13:45"
+  },
+  {
+   "topic": "productivity 'Batch emails and messages' vs productivity 'Deep work block' at 15:00",
+   "chosen": "productivity: 'Deep work block' keeps 15:00-16:30",
+   "overruled": [
+    "productivity"
+   ],
+   "rationale": "balanced mode weights: productivity x1.0 outranks productivity x1.0 for these blocks",
+   "effect": "'Batch emails and messages' moved 15:00->16:30"
+  },
+  {
+   "topic": "physical_health 'Movement break' vs productivity 'Deep work block' at 15:00",
+   "chosen": "productivity: 'Deep work block' keeps 15:00-16:30",
+   "overruled": [
+    "physical_health"
+   ],
+   "rationale": "balanced mode weights: productivity x1.0 outranks physical_health x1.0 for these blocks",
+   "effect": "'Movement break' moved 15:00->17:00"
+  }
+ ],
+ "proposals": [
+  {
+   "persona": "work",
+   "proposed_blocks": [
+    {
+     "start": "08:30",
+     "end": "10:00",
+     "title": "Submit conference report",
+     "kind": "task",
+     "task_id": "t1",
+     "reason": "priority 1, due 12:00"
+    },
+    {
+     "start": "10:30",
+     "end": "11:00",
+     "title": "Submit conference report",
+     "kind": "task",
+     "task_id": "t1",
+     "reason": "priority 1, due 12:00"
+    },
+    {
+     "start": "11:00",
+     "end": "12:30",
+     "title": "Finish grant budget",
+     "kind": "task",
+     "task_id": "t2",
+     "reason": "priority 1, due 16:30"
+    },
+    {
+     "start": "12:30",
+     "end": "12:45",
+     "title": "Email advisor",
+     "kind": "task",
+     "task_id": "t3",
+     "reason": "priority 3"
+    }
+   ],
+   "priority_score": 7.0,
+   "warnings": [],
+   "non_negotiables": [
+    "Submit conference report before 12:00",
+    "Finish grant budget before 16:30"
+   ]
+  },
+  {
+   "persona": "productivity",
+   "proposed_blocks": [
+    {
+     "start": "10:30",
+     "end": "12:00",
+     "title": "Deep work block",
+     "kind": "focus",
+     "task_id": null,
+     "reason": "largest free window"
+    },
+    {
+     "start": "15:00",
+     "end": "15:30",
+     "title": "Batch emails and messages",
+     "kind": "admin",
+     "task_id": null,
+     "reason": "one admin block limits context switching"
+    }
+   ],
+   "priority_score": 5.0,
+   "warnings": [],
+   "non_negotiables": []
+  },
+  {
+   "persona": "mental_health",
+   "proposed_blocks": [],
+   "priority_score": 4.0,
+   "warnings": [],
+   "non_negotiables": [
+    "hard stop at 18:00",
+    "recovery after long meeting runs"
+   ]
+  },
+  {
+   "persona": "physical_health",
+   "proposed_blocks": [
+    {
+     "start": "11:30",
+     "end": "12:15",
+     "title": "Lunch",
+     "kind": "lunch",
+     "task_id": null,
+     "reason": "protect the meal window"
+    },
+    {
+     "start": "15:00",
+     "end": "15:15",
+     "title": "Movement break",
+     "kind": "break",
+     "task_id": null,
+     "reason": "avoid long sedentary stretch"
+    }
+   ],
+   "priority_score": 5.0,
+   "warnings": [],
+   "non_negotiables": [
+    "lunch in window"
+   ]
+  }
+ ],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 5,
+ "runtime_s": 0.017387400032021105,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "persona:work",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 438,
+   "completion_tokens": 178
+  },
+  {
+   "role": "persona:productivity",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 438,
+   "completion_tokens": 100
+  },
+  {
+   "role": "persona:mental_health",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 438,
+   "completion_tokens": 42
+  },
+  {
+   "role": "persona:physical_health",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 438,
+   "completion_tokens": 98
+  },
+  {
+   "role": "orchestrator",
+   "attempt": 0,
+   "seconds": 0.001,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 831,
+   "completion_tokens": 689
+  }
+ ]
+}

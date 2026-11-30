@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "title": "Standup + planning",
+    "start": "09:30",
+    "end": "10:30"
+  },
+  {
+    "id": "m2",
+    "title": "Design review",
+    "start": "10:30",
+    "end": "11:30"
+  },
+  {
+    "id": "m3",
+    "title": "Advisor sync",
+    "start": "14:30",
+    "end": "15:30"
+  },
+  {
+    "id": "m4",
+    "title": "Team review",
+    "start": "16:00",
+    "end": "17:00"
+  }
+]

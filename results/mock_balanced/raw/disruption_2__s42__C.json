@@ -1,0 +1,209 @@
+{
+ "label": "council",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "13:45",
+   "end": "14:00",
+   "title": "Reply to Release manager (teams)",
+   "kind": "reply",
+   "task_id": null,
+   "reason": "high-urgency mention needs a prompt answer"
+  },
+  {
+   "start": "16:00",
+   "end": "16:45",
+   "title": "Investigate flaky test",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "priority 1, due 18:00"
+  },
+  {
+   "start": "16:45",
+   "end": "17:05",
+   "title": "Reply to release thread",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "priority 2"
+  },
+  {
+   "start": "17:30",
+   "end": "18:00",
+   "title": "Batch emails and messages",
+   "kind": "admin",
+   "task_id": null,
+   "reason": "one admin block limits context switching"
+  },
+  {
+   "start": "17:05",
+   "end": "17:20",
+   "title": "Movement break",
+   "kind": "break",
+   "task_id": null,
+   "reason": "avoid long sedentary stretch"
+  }
+ ],
+ "decisions": [
+  {
+   "topic": "'Deep work block' has no room today",
+   "chosen": "drop/defer",
+   "overruled": [
+    "productivity"
+   ],
+   "rationale": "no free window long enough after higher-ranked items",
+   "effect": "'Deep work block' deferred"
+  },
+  {
+   "topic": "physical_health 'Movement break' vs work 'Investigate flaky test' at 16:00",
+   "chosen": "work: 'Investigate flaky test' keeps 16:00-16:45",
+   "overruled": [
+    "physical_health"
+   ],
+   "rationale": "balanced mode weights: work x1.0 outranks physical_health x1.0 for these blocks",
+   "effect": "'Movement break' moved 16:00->17:05"
+  }
+ ],
+ "proposals": [
+  {
+   "persona": "work",
+   "proposed_blocks": [
+    {
+     "start": "13:45",
+     "end": "14:00",
+     "title": "Reply to Release manager (teams)",
+     "kind": "reply",
+     "task_id": null,
+     "reason": "high-urgency mention needs a prompt answer"
+    },
+    {
+     "start": "16:00",
+     "end": "16:45",
+     "title": "Investigate flaky test",
+     "kind": "task",
+     "task_id": "t1",
+     "reason": "priority 1, due 18:00"
+    },
+    {
+     "start": "16:45",
+     "end": "17:05",
+     "title": "Reply to release thread",
+     "kind": "task",
+     "task_id": "t2",
+     "reason": "priority 2"
+    }
+   ],
+   "priority_score": 8.0,
+   "warnings": [],
+   "non_negotiables": [
+    "answer urgent mention today",
+    "Investigate flaky test before 18:00"
+   ]
+  },
+  {
+   "persona": "productivity",
+   "proposed_blocks": [
+    {
+     "start": "16:00",
+     "end": "17:30",
+     "title": "Deep work block",
+     "kind": "focus",
+     "task_id": null,
+     "reason": "largest free window"
+    },
+    {
+     "start": "17:30",
+     "end": "18:00",
+     "title": "Batch emails and messages",
+     "kind": "admin",
+     "task_id": null,
+     "reason": "one admin block limits context switching"
+    }
+   ],
+   "priority_score": 5.0,
+   "warnings": [],
+   "non_negotiables": []
+  },
+  {
+   "persona": "mental_health",
+   "proposed_blocks": [],
+   "priority_score": 8.0,
+   "warnings": [
+    "180 min of back-to-back meetings ending 12:00"
+   ],
+   "non_negotiables": [
+    "hard stop at 18:00",
+    "recovery after long meeting runs"
+   ]
+  },
+  {
+   "persona": "physical_health",
+   "proposed_blocks": [
+    {
+     "start": "16:00",
+     "end": "16:15",
+     "title": "Movement break",
+     "kind": "break",
+     "task_id": null,
+     "reason": "avoid long sedentary stretch"
+    }
+   ],
+   "priority_score": 5.0,
+   "warnings": [],
+   "non_negotiables": [
+    "lunch in window"
+   ]
+  }
+ ],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 5,
+ "runtime_s": 0.023542600101791322,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "persona:work",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 396,
+   "completion_tokens": 152
+  },
+  {
+   "role": "persona:productivity",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 396,
+   "completion_tokens": 100
+  },
+  {
+   "role": "persona:mental_health",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 396,
+   "completion_tokens": 54
+  },
+  {
+   "role": "persona:physical_health",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 396,
+   "completion_tokens": 67
+  },
+  {
+   "role": "orchestrator",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 749,
+   "completion_tokens": 334
+  }
+ ]
+}

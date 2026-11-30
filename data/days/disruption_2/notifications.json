@@ -1,0 +1,18 @@
+[
+  {
+    "id": "n1",
+    "source": "teams",
+    "sender": "Release manager",
+    "urgency": "high",
+    "timestamp": "2026-12-01T13:40:00",
+    "summary": "@you blocking release: prod bug needs a decision now"
+  },
+  {
+    "id": "n2",
+    "source": "instagram",
+    "sender": "friend",
+    "urgency": "low",
+    "timestamp": "2026-12-01T13:05:00",
+    "summary": "sent you a reel"
+  }
+]

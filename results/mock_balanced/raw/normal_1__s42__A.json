@@ -1,0 +1,56 @@
+{
+ "label": "single_prompt",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "10:00",
+   "end": "11:30",
+   "title": "Draft literature review section",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "by priority"
+  },
+  {
+   "start": "08:30",
+   "end": "09:30",
+   "title": "Prepare slides for Thursday",
+   "kind": "task",
+   "task_id": "t4",
+   "reason": "by priority"
+  },
+  {
+   "start": "11:30",
+   "end": "12:30",
+   "title": "Grade 10 quizzes",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "by priority"
+  },
+  {
+   "start": "12:30",
+   "end": "12:50",
+   "title": "Fill out registrar forms",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "by priority"
+  }
+ ],
+ "decisions": [],
+ "proposals": [],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 1,
+ "runtime_s": 0.005918500013649464,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "single_prompt",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 465,
+   "completion_tokens": 145
+  }
+ ]
+}

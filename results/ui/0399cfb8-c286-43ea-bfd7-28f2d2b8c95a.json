@@ -1,0 +1,640 @@
+{
+  "result": {
+    "plan_id": "0399cfb8-c286-43ea-bfd7-28f2d2b8c95a",
+    "snapshot": {
+      "date": "2026-12-01",
+      "now": "21:39",
+      "mode": "balanced"
+    },
+    "blocks": [
+      {
+        "start": "08:45",
+        "end": "09:30",
+        "title": "Review pull requests",
+        "kind": "task",
+        "task_id": "t3",
+        "reason": "priority 2",
+        "id": "b01",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "09:30",
+        "end": "10:30",
+        "title": "Sprint review",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b02",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m1",
+        "persona": ""
+      },
+      {
+        "start": "10:30",
+        "end": "11:30",
+        "title": "Design sync",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b03",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m2",
+        "persona": ""
+      },
+      {
+        "start": "11:30",
+        "end": "12:30",
+        "title": "Client call",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b04",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m3",
+        "persona": ""
+      },
+      {
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Lunch",
+        "kind": "lunch",
+        "task_id": null,
+        "reason": "protect the meal window",
+        "id": "b05",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Capstone workshop",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b06",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m4",
+        "persona": ""
+      },
+      {
+        "start": "15:00",
+        "end": "15:15",
+        "title": "Decompression buffer",
+        "kind": "buffer",
+        "task_id": null,
+        "reason": "after 120 min meeting/run",
+        "id": "b07",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:15",
+        "end": "15:45",
+        "title": "Friend Meetup",
+        "kind": "task",
+        "task_id": "ui-task-2395b22edd",
+        "reason": "priority 2",
+        "id": "b08",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:45",
+        "end": "16:45",
+        "title": "Write capstone README",
+        "kind": "task",
+        "task_id": "t2",
+        "reason": "priority 2",
+        "id": "b09",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "16:45",
+        "end": "17:05",
+        "title": "Update expense sheet",
+        "kind": "task",
+        "task_id": "t4",
+        "reason": "priority 3",
+        "id": "b10",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "17:05",
+        "end": "17:35",
+        "title": "Batch emails and messages",
+        "kind": "admin",
+        "task_id": null,
+        "reason": "one admin block limits context switching",
+        "id": "b11",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "17:35",
+        "end": "17:50",
+        "title": "Movement break",
+        "kind": "break",
+        "task_id": null,
+        "reason": "avoid long sedentary stretch",
+        "id": "b12",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "20:54",
+        "end": "21:39",
+        "title": "Revise timeline for client",
+        "kind": "task",
+        "task_id": "t1",
+        "reason": "priority 1, due 17:30",
+        "id": "b13",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      }
+    ],
+    "decisions": [],
+    "issues_before": [],
+    "issues_after": [],
+    "repair_passes": 0,
+    "fallback_used": false,
+    "warnings": [],
+    "llm_calls": 5,
+    "runtime_s": 0.012587200035341084,
+    "backend": "mock",
+    "mock": true,
+    "user_request": "",
+    "day_id": "demo_disruption",
+    "diff": {
+      "added": [],
+      "removed": [],
+      "moved": []
+    }
+  },
+  "snapshot": {
+    "day_id": "demo_disruption",
+    "date": "2026-12-01",
+    "now": "21:39",
+    "mode": "balanced",
+    "prefs": {
+      "day_start": "08:00",
+      "day_end": "18:00",
+      "lunch_start": "11:30",
+      "lunch_end": "14:00",
+      "lunch_min": 30,
+      "buffer_min": 15,
+      "meeting_run_threshold_min": 180,
+      "movement_min": 10,
+      "focus_block_min": 90,
+      "min_block_min": 15,
+      "max_blocks_per_persona": 5,
+      "back_to_back_gap_min": 10
+    },
+    "calendar": [
+      {
+        "id": "m1",
+        "title": "Sprint review",
+        "start": "09:30",
+        "end": "10:30"
+      },
+      {
+        "id": "m2",
+        "title": "Design sync",
+        "start": "10:30",
+        "end": "11:30"
+      },
+      {
+        "id": "m3",
+        "title": "Client call",
+        "start": "11:30",
+        "end": "12:30"
+      },
+      {
+        "id": "m4",
+        "title": "Capstone workshop",
+        "start": "13:00",
+        "end": "15:00"
+      }
+    ],
+    "tasks": [],
+    "emails": [
+      {
+        "id": "e4",
+        "sender": "Teammate Sam",
+        "subject": "Draft comments",
+        "snippet": "Left a few comments in the shared draft.",
+        "timestamp": "2026-12-01T06:00:00",
+        "important": true
+      },
+      {
+        "id": "e1",
+        "sender": "Dr. Rivera",
+        "subject": "Quick question on chapter 3",
+        "snippet": "Can you send the revised figures when you get a chance?",
+        "timestamp": "2026-12-01T03:00:00",
+        "important": true
+      },
+      {
+        "id": "e2",
+        "sender": "Registrar",
+        "subject": "Form reminder",
+        "snippet": "Your enrollment form is due next week.",
+        "timestamp": "2026-12-01T00:00:00",
+        "important": false
+      },
+      {
+        "id": "e3",
+        "sender": "Lab list",
+        "subject": "Seminar Friday",
+        "snippet": "Pizza provided. RSVP by Thursday.",
+        "timestamp": "2026-12-01T00:00:00",
+        "important": false
+      }
+    ],
+    "notifications": [
+      {
+        "id": "n1",
+        "source": "instagram",
+        "sender": "campus_events",
+        "urgency": "low",
+        "timestamp": "2026-12-01T06:30:00",
+        "summary": "New story from campus_events"
+      },
+      {
+        "id": "n2",
+        "source": "teams",
+        "sender": "Group chat",
+        "urgency": "low",
+        "timestamp": "2026-12-01T05:30:00",
+        "summary": "Lunch plans anyone?"
+      }
+    ],
+    "warnings": [],
+    "user_request": "",
+    "locked_blocks": [
+      {
+        "start": "20:54",
+        "end": "21:39",
+        "title": "Revise timeline for client",
+        "kind": "task",
+        "task_id": "t1",
+        "reason": "priority 1, due 17:30",
+        "id": "b01",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "08:45",
+        "end": "09:30",
+        "title": "Review pull requests",
+        "kind": "task",
+        "task_id": "t3",
+        "reason": "priority 2",
+        "id": "b02",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Lunch",
+        "kind": "lunch",
+        "task_id": null,
+        "reason": "protect the meal window",
+        "id": "b06",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:00",
+        "end": "15:15",
+        "title": "Decompression buffer",
+        "kind": "buffer",
+        "task_id": null,
+        "reason": "after 120 min meeting/run",
+        "id": "b08",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:15",
+        "end": "15:45",
+        "title": "Friend Meetup",
+        "kind": "task",
+        "task_id": "ui-task-2395b22edd",
+        "reason": "priority 2",
+        "id": "b09",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:45",
+        "end": "16:45",
+        "title": "Write capstone README",
+        "kind": "task",
+        "task_id": "t2",
+        "reason": "priority 2",
+        "id": "b10",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "16:45",
+        "end": "17:05",
+        "title": "Update expense sheet",
+        "kind": "task",
+        "task_id": "t4",
+        "reason": "priority 3",
+        "id": "b11",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "17:05",
+        "end": "17:35",
+        "title": "Batch emails and messages",
+        "kind": "admin",
+        "task_id": null,
+        "reason": "one admin block limits context switching",
+        "id": "b12",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "17:35",
+        "end": "17:50",
+        "title": "Movement break",
+        "kind": "break",
+        "task_id": null,
+        "reason": "avoid long sedentary stretch",
+        "id": "b13",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      }
+    ]
+  },
+  "plan": {
+    "mode": "balanced",
+    "blocks": [
+      {
+        "start": "08:45",
+        "end": "09:30",
+        "title": "Review pull requests",
+        "kind": "task",
+        "task_id": "t3",
+        "reason": "priority 2",
+        "id": "b01",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "09:30",
+        "end": "10:30",
+        "title": "Sprint review",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b02",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m1",
+        "persona": ""
+      },
+      {
+        "start": "10:30",
+        "end": "11:30",
+        "title": "Design sync",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b03",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m2",
+        "persona": ""
+      },
+      {
+        "start": "11:30",
+        "end": "12:30",
+        "title": "Client call",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b04",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m3",
+        "persona": ""
+      },
+      {
+        "start": "12:30",
+        "end": "13:00",
+        "title": "Lunch",
+        "kind": "lunch",
+        "task_id": null,
+        "reason": "protect the meal window",
+        "id": "b05",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "13:00",
+        "end": "15:00",
+        "title": "Capstone workshop",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b06",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m4",
+        "persona": ""
+      },
+      {
+        "start": "15:00",
+        "end": "15:15",
+        "title": "Decompression buffer",
+        "kind": "buffer",
+        "task_id": null,
+        "reason": "after 120 min meeting/run",
+        "id": "b07",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:15",
+        "end": "15:45",
+        "title": "Friend Meetup",
+        "kind": "task",
+        "task_id": "ui-task-2395b22edd",
+        "reason": "priority 2",
+        "id": "b08",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:45",
+        "end": "16:45",
+        "title": "Write capstone README",
+        "kind": "task",
+        "task_id": "t2",
+        "reason": "priority 2",
+        "id": "b09",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "16:45",
+        "end": "17:05",
+        "title": "Update expense sheet",
+        "kind": "task",
+        "task_id": "t4",
+        "reason": "priority 3",
+        "id": "b10",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "17:05",
+        "end": "17:35",
+        "title": "Batch emails and messages",
+        "kind": "admin",
+        "task_id": null,
+        "reason": "one admin block limits context switching",
+        "id": "b11",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "17:35",
+        "end": "17:50",
+        "title": "Movement break",
+        "kind": "break",
+        "task_id": null,
+        "reason": "avoid long sedentary stretch",
+        "id": "b12",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "20:54",
+        "end": "21:39",
+        "title": "Revise timeline for client",
+        "kind": "task",
+        "task_id": "t1",
+        "reason": "priority 1, due 17:30",
+        "id": "b13",
+        "fixed": false,
+        "locked": true,
+        "ref_id": null,
+        "persona": ""
+      }
+    ],
+    "decisions": [],
+    "proposals": [
+      {
+        "persona": "work",
+        "proposed_blocks": [],
+        "priority_score": 5.0,
+        "warnings": [],
+        "non_negotiables": []
+      },
+      {
+        "persona": "productivity",
+        "proposed_blocks": [],
+        "priority_score": 5.0,
+        "warnings": [],
+        "non_negotiables": []
+      },
+      {
+        "persona": "mental_health",
+        "proposed_blocks": [],
+        "priority_score": 8.0,
+        "warnings": [
+          "180 min of back-to-back meetings ending 12:30"
+        ],
+        "non_negotiables": [
+          "hard stop at 18:00",
+          "recovery after long meeting runs"
+        ]
+      },
+      {
+        "persona": "physical_health",
+        "proposed_blocks": [],
+        "priority_score": 5.0,
+        "warnings": [],
+        "non_negotiables": [
+          "lunch in window"
+        ]
+      }
+    ],
+    "issues_before": [],
+    "issues_after": [],
+    "repair_passes": 0,
+    "fallback_used": false,
+    "fallback_log": [],
+    "repair_log": [],
+    "warnings": [],
+    "llm_calls": 5,
+    "generation_runtime_s": 0.011709699989296496,
+    "repair_runtime_s": 0.0008775000460445881
+  }
+}

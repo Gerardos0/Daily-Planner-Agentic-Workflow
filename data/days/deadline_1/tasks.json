@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "title": "Submit conference report",
+    "priority": 1,
+    "est_minutes": 120,
+    "deadline": "12:00",
+    "notes": ""
+  },
+  {
+    "id": "t2",
+    "title": "Finish grant budget",
+    "priority": 1,
+    "est_minutes": 90,
+    "deadline": "16:30",
+    "notes": ""
+  },
+  {
+    "id": "t3",
+    "title": "Email advisor",
+    "priority": 3,
+    "est_minutes": 15,
+    "deadline": null,
+    "notes": ""
+  }
+]

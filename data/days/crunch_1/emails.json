@@ -1,0 +1,34 @@
+[
+  {
+    "id": "e1",
+    "sender": "Dr. Rivera",
+    "subject": "Quick question on chapter 3",
+    "snippet": "Can you send the revised figures when you get a chance?",
+    "timestamp": "2026-12-01T03:00:00",
+    "important": true
+  },
+  {
+    "id": "e2",
+    "sender": "Registrar",
+    "subject": "Form reminder",
+    "snippet": "Your enrollment form is due next week.",
+    "timestamp": "2026-12-01T00:00:00",
+    "important": false
+  },
+  {
+    "id": "e3",
+    "sender": "Lab list",
+    "subject": "Seminar Friday",
+    "snippet": "Pizza provided. RSVP by Thursday.",
+    "timestamp": "2026-12-01T00:00:00",
+    "important": false
+  },
+  {
+    "id": "e4",
+    "sender": "Teammate Sam",
+    "subject": "Draft comments",
+    "snippet": "Left a few comments in the shared draft.",
+    "timestamp": "2026-12-01T06:00:00",
+    "important": true
+  }
+]

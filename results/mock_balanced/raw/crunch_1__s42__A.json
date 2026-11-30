@@ -1,0 +1,56 @@
+{
+ "label": "single_prompt",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "08:00",
+   "end": "08:45",
+   "title": "Send client summary",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "by priority"
+  },
+  {
+   "start": "12:00",
+   "end": "12:45",
+   "title": "Review pull requests",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "by priority"
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "title": "Update roadmap",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "by priority"
+  },
+  {
+   "start": "16:00",
+   "end": "16:20",
+   "title": "Expense report",
+   "kind": "task",
+   "task_id": "t4",
+   "reason": "by priority"
+  }
+ ],
+ "decisions": [],
+ "proposals": [],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 1,
+ "runtime_s": 0.004032200085930526,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "single_prompt",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 506,
+   "completion_tokens": 137
+  }
+ ]
+}

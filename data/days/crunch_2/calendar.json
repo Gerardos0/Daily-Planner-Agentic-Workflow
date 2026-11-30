@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m1",
+    "title": "Planning",
+    "start": "09:00",
+    "end": "10:30"
+  },
+  {
+    "id": "m2",
+    "title": "Budget review",
+    "start": "10:30",
+    "end": "11:30"
+  },
+  {
+    "id": "m3",
+    "title": "Vendor call",
+    "start": "11:30",
+    "end": "12:30"
+  },
+  {
+    "id": "m4",
+    "title": "Steering committee",
+    "start": "13:30",
+    "end": "15:00"
+  },
+  {
+    "id": "m5",
+    "title": "Workshop",
+    "start": "15:00",
+    "end": "16:30"
+  }
+]

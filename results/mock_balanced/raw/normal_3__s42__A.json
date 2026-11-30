@@ -1,0 +1,48 @@
+{
+ "label": "single_prompt",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "08:45",
+   "end": "10:15",
+   "title": "Finish assignment 4",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "by priority"
+  },
+  {
+   "start": "10:15",
+   "end": "11:00",
+   "title": "Clean dataset",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "by priority"
+  },
+  {
+   "start": "11:30",
+   "end": "12:30",
+   "title": "Read two papers",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "by priority"
+  }
+ ],
+ "decisions": [],
+ "proposals": [],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 1,
+ "runtime_s": 0.003374699968844652,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "single_prompt",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 434,
+   "completion_tokens": 105
+  }
+ ]
+}

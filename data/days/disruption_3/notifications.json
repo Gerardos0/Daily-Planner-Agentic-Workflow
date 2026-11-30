@@ -1,0 +1,18 @@
+[
+  {
+    "id": "n1",
+    "source": "teams",
+    "sender": "Prof. Lee",
+    "urgency": "high",
+    "timestamp": "2026-12-01T15:17:00",
+    "summary": "@you urgent: need the dataset link today ASAP"
+  },
+  {
+    "id": "n2",
+    "source": "instagram",
+    "sender": "campus_events",
+    "urgency": "low",
+    "timestamp": "2026-12-01T14:50:00",
+    "summary": "New story"
+  }
+]

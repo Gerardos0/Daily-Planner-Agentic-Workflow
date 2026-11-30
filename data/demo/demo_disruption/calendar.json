@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "title": "Sprint review",
+    "start": "09:30",
+    "end": "10:30"
+  },
+  {
+    "id": "m2",
+    "title": "Design sync",
+    "start": "10:30",
+    "end": "11:30"
+  },
+  {
+    "id": "m3",
+    "title": "Client call",
+    "start": "11:30",
+    "end": "12:30"
+  },
+  {
+    "id": "m4",
+    "title": "Capstone workshop",
+    "start": "13:00",
+    "end": "15:00"
+  }
+]

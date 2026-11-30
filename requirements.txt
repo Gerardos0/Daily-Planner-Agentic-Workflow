@@ -1,0 +1,11 @@
+pydantic>=2.5
+# dev / tests
+pytest>=7.4
+# optional (stretch live Google Calendar connector only)
+# google-api-python-client
+# google-auth
+# google-auth-oauthlib
+
+fastapi>=0.110
+uvicorn>=0.27
+httpx>=0.27

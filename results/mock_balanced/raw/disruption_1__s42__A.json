@@ -1,0 +1,48 @@
+{
+ "label": "single_prompt",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "17:00",
+   "end": "17:45",
+   "title": "Revise project timeline for client",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "by priority"
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "title": "Write status update",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "by priority"
+  },
+  {
+   "start": "14:10",
+   "end": "14:30",
+   "title": "Review notes",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "by priority"
+  }
+ ],
+ "decisions": [],
+ "proposals": [],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 1,
+ "runtime_s": 0.002553400001488626,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "single_prompt",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 455,
+   "completion_tokens": 110
+  }
+ ]
+}

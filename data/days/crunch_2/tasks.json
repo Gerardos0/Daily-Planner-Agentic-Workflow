@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "title": "Prepare board update",
+    "priority": 1,
+    "est_minutes": 45,
+    "deadline": "18:00",
+    "notes": ""
+  },
+  {
+    "id": "t2",
+    "title": "Reply to vendor",
+    "priority": 2,
+    "est_minutes": 20,
+    "deadline": null,
+    "notes": ""
+  },
+  {
+    "id": "t3",
+    "title": "Triage backlog",
+    "priority": 3,
+    "est_minutes": 30,
+    "deadline": null,
+    "notes": ""
+  }
+]

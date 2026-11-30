@@ -1,0 +1,239 @@
+{
+ "label": "council",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "11:30",
+   "end": "12:15",
+   "title": "Lunch",
+   "kind": "lunch",
+   "task_id": null,
+   "reason": "protect the meal window"
+  },
+  {
+   "start": "08:45",
+   "end": "10:15",
+   "title": "Finish assignment 4",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "priority 2, due 17:00"
+  },
+  {
+   "start": "10:15",
+   "end": "11:00",
+   "title": "Clean dataset",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "priority 2"
+  },
+  {
+   "start": "12:15",
+   "end": "13:45",
+   "title": "Deep work block",
+   "kind": "focus",
+   "task_id": null,
+   "reason": "largest free window"
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "title": "Read two papers",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "priority 3"
+  },
+  {
+   "start": "16:00",
+   "end": "16:30",
+   "title": "Batch emails and messages",
+   "kind": "admin",
+   "task_id": null,
+   "reason": "one admin block limits context switching"
+  },
+  {
+   "start": "16:30",
+   "end": "16:45",
+   "title": "Movement break",
+   "kind": "break",
+   "task_id": null,
+   "reason": "avoid long sedentary stretch"
+  }
+ ],
+ "decisions": [
+  {
+   "topic": "productivity 'Deep work block' vs physical_health 'Lunch' at 11:30",
+   "chosen": "physical_health: 'Lunch' keeps 11:30-12:15",
+   "overruled": [
+    "productivity"
+   ],
+   "rationale": "balanced mode weights: physical_health x1.0 outranks productivity x1.0 for these blocks",
+   "effect": "'Deep work block' moved 11:30->12:15"
+  },
+  {
+   "topic": "work 'Read two papers' vs physical_health 'Lunch' at 11:30",
+   "chosen": "physical_health: 'Lunch' keeps 11:30-12:15",
+   "overruled": [
+    "work"
+   ],
+   "rationale": "balanced mode weights: physical_health x1.0 outranks work x1.0 for these blocks",
+   "effect": "'Read two papers' moved 11:30->13:45"
+  },
+  {
+   "topic": "physical_health 'Movement break' vs productivity 'Batch emails and messages' at 16:00",
+   "chosen": "productivity: 'Batch emails and messages' keeps 16:00-16:30",
+   "overruled": [
+    "physical_health"
+   ],
+   "rationale": "balanced mode weights: productivity x1.0 outranks physical_health x1.0 for these blocks",
+   "effect": "'Movement break' moved 16:00->16:30"
+  }
+ ],
+ "proposals": [
+  {
+   "persona": "work",
+   "proposed_blocks": [
+    {
+     "start": "08:45",
+     "end": "10:15",
+     "title": "Finish assignment 4",
+     "kind": "task",
+     "task_id": "t1",
+     "reason": "priority 2, due 17:00"
+    },
+    {
+     "start": "10:15",
+     "end": "11:00",
+     "title": "Clean dataset",
+     "kind": "task",
+     "task_id": "t3",
+     "reason": "priority 2"
+    },
+    {
+     "start": "11:30",
+     "end": "12:30",
+     "title": "Read two papers",
+     "kind": "task",
+     "task_id": "t2",
+     "reason": "priority 3"
+    }
+   ],
+   "priority_score": 7.0,
+   "warnings": [],
+   "non_negotiables": [
+    "Finish assignment 4 before 17:00"
+   ]
+  },
+  {
+   "persona": "productivity",
+   "proposed_blocks": [
+    {
+     "start": "11:30",
+     "end": "13:00",
+     "title": "Deep work block",
+     "kind": "focus",
+     "task_id": null,
+     "reason": "largest free window"
+    },
+    {
+     "start": "16:00",
+     "end": "16:30",
+     "title": "Batch emails and messages",
+     "kind": "admin",
+     "task_id": null,
+     "reason": "one admin block limits context switching"
+    }
+   ],
+   "priority_score": 5.0,
+   "warnings": [],
+   "non_negotiables": []
+  },
+  {
+   "persona": "mental_health",
+   "proposed_blocks": [],
+   "priority_score": 4.0,
+   "warnings": [],
+   "non_negotiables": [
+    "hard stop at 18:00",
+    "recovery after long meeting runs"
+   ]
+  },
+  {
+   "persona": "physical_health",
+   "proposed_blocks": [
+    {
+     "start": "11:30",
+     "end": "12:15",
+     "title": "Lunch",
+     "kind": "lunch",
+     "task_id": null,
+     "reason": "protect the meal window"
+    },
+    {
+     "start": "16:00",
+     "end": "16:15",
+     "title": "Movement break",
+     "kind": "break",
+     "task_id": null,
+     "reason": "avoid long sedentary stretch"
+    }
+   ],
+   "priority_score": 5.0,
+   "warnings": [],
+   "non_negotiables": [
+    "lunch in window"
+   ]
+  }
+ ],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 5,
+ "runtime_s": 0.018411200027912855,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "persona:work",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 434,
+   "completion_tokens": 128
+  },
+  {
+   "role": "persona:productivity",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 434,
+   "completion_tokens": 100
+  },
+  {
+   "role": "persona:mental_health",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 434,
+   "completion_tokens": 42
+  },
+  {
+   "role": "persona:physical_health",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 434,
+   "completion_tokens": 98
+  },
+  {
+   "role": "orchestrator",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 780,
+   "completion_tokens": 491
+  }
+ ]
+}

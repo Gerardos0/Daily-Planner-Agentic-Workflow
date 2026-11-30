@@ -1,0 +1,26 @@
+[
+  {
+    "id": "t1",
+    "title": "Finish assignment 4",
+    "priority": 2,
+    "est_minutes": 90,
+    "deadline": "17:00",
+    "notes": ""
+  },
+  {
+    "id": "t2",
+    "title": "Read two papers",
+    "priority": 3,
+    "est_minutes": 60,
+    "deadline": null,
+    "notes": ""
+  },
+  {
+    "id": "t3",
+    "title": "Clean dataset",
+    "priority": 2,
+    "est_minutes": 45,
+    "deadline": null,
+    "notes": ""
+  }
+]

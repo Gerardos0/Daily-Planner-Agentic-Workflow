@@ -1,0 +1,376 @@
+{
+  "result": {
+    "plan_id": "abdddadf-58fc-47f5-94d2-02139f5c0ce1",
+    "snapshot": {
+      "date": "2026-12-01",
+      "now": "15:20",
+      "mode": "deadline"
+    },
+    "blocks": [
+      {
+        "start": "09:30",
+        "end": "11:30",
+        "title": "Workshop",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b01",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m1",
+        "persona": ""
+      },
+      {
+        "start": "13:00",
+        "end": "14:00",
+        "title": "Lab meeting",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b02",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m2",
+        "persona": ""
+      },
+      {
+        "start": "15:20",
+        "end": "15:35",
+        "title": "Reply to Prof. Lee (teams)",
+        "kind": "reply",
+        "task_id": null,
+        "reason": "high-urgency mention needs a prompt answer",
+        "id": "b03",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:45",
+        "end": "16:45",
+        "title": "Team review",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b04",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m3",
+        "persona": ""
+      },
+      {
+        "start": "16:45",
+        "end": "17:25",
+        "title": "Finalize slide deck",
+        "kind": "task",
+        "task_id": "t1",
+        "reason": "priority 1, due 18:00",
+        "id": "b05",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "17:25",
+        "end": "17:45",
+        "title": "Send meeting notes",
+        "kind": "task",
+        "task_id": "t2",
+        "reason": "priority 3",
+        "id": "b06",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      }
+    ],
+    "decisions": [
+      {
+        "topic": "'Batch emails and messages' has no room today",
+        "chosen": "drop/defer",
+        "overruled": [
+          "productivity"
+        ],
+        "rationale": "no free window long enough after higher-ranked items",
+        "effect": "'Batch emails and messages' deferred"
+      }
+    ],
+    "issues_before": [],
+    "issues_after": [],
+    "repair_passes": 0,
+    "fallback_used": false,
+    "warnings": [],
+    "llm_calls": 5,
+    "runtime_s": 0.03,
+    "backend": "mock",
+    "backend_name": "mock",
+    "day_id": "disruption_3",
+    "mock": true
+  },
+  "snapshot": {
+    "day_id": "disruption_3",
+    "date": "2026-12-01",
+    "now": "15:20",
+    "mode": "deadline",
+    "prefs": {
+      "day_start": "08:00",
+      "day_end": "18:00",
+      "lunch_start": "11:30",
+      "lunch_end": "14:00",
+      "lunch_min": 30,
+      "buffer_min": 15,
+      "meeting_run_threshold_min": 180,
+      "movement_min": 10,
+      "focus_block_min": 90,
+      "min_block_min": 15,
+      "max_blocks_per_persona": 5,
+      "back_to_back_gap_min": 10
+    },
+    "calendar": [
+      {
+        "id": "m1",
+        "title": "Workshop",
+        "start": "09:30",
+        "end": "11:30"
+      },
+      {
+        "id": "m2",
+        "title": "Lab meeting",
+        "start": "13:00",
+        "end": "14:00"
+      },
+      {
+        "id": "m3",
+        "title": "Team review",
+        "start": "15:45",
+        "end": "16:45"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Finalize slide deck",
+        "priority": 1,
+        "est_minutes": 40,
+        "deadline": "18:00",
+        "notes": ""
+      },
+      {
+        "id": "t2",
+        "title": "Send meeting notes",
+        "priority": 3,
+        "est_minutes": 20,
+        "deadline": null,
+        "notes": ""
+      }
+    ],
+    "emails": [
+      {
+        "id": "e1",
+        "sender": "Dr. Rivera",
+        "subject": "Quick question on chapter 3",
+        "snippet": "Can you send the revised figures when you get a chance?",
+        "timestamp": "2026-12-01T10:20:00",
+        "important": true
+      }
+    ],
+    "notifications": [
+      {
+        "id": "n1",
+        "source": "teams",
+        "sender": "Prof. Lee",
+        "urgency": "high",
+        "timestamp": "2026-12-01T15:17:00",
+        "summary": "@you urgent: need the dataset link today ASAP"
+      },
+      {
+        "id": "n2",
+        "source": "instagram",
+        "sender": "campus_events",
+        "urgency": "low",
+        "timestamp": "2026-12-01T14:50:00",
+        "summary": "New story"
+      }
+    ],
+    "warnings": [],
+    "locked_blocks": []
+  },
+  "plan": {
+    "mode": "deadline",
+    "blocks": [
+      {
+        "start": "09:30",
+        "end": "11:30",
+        "title": "Workshop",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b01",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m1",
+        "persona": ""
+      },
+      {
+        "start": "13:00",
+        "end": "14:00",
+        "title": "Lab meeting",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b02",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m2",
+        "persona": ""
+      },
+      {
+        "start": "15:20",
+        "end": "15:35",
+        "title": "Reply to Prof. Lee (teams)",
+        "kind": "reply",
+        "task_id": null,
+        "reason": "high-urgency mention needs a prompt answer",
+        "id": "b03",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "15:45",
+        "end": "16:45",
+        "title": "Team review",
+        "kind": "meeting",
+        "task_id": null,
+        "reason": "",
+        "id": "b04",
+        "fixed": true,
+        "locked": false,
+        "ref_id": "m3",
+        "persona": ""
+      },
+      {
+        "start": "16:45",
+        "end": "17:25",
+        "title": "Finalize slide deck",
+        "kind": "task",
+        "task_id": "t1",
+        "reason": "priority 1, due 18:00",
+        "id": "b05",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      },
+      {
+        "start": "17:25",
+        "end": "17:45",
+        "title": "Send meeting notes",
+        "kind": "task",
+        "task_id": "t2",
+        "reason": "priority 3",
+        "id": "b06",
+        "fixed": false,
+        "locked": false,
+        "ref_id": null,
+        "persona": ""
+      }
+    ],
+    "decisions": [
+      {
+        "topic": "'Batch emails and messages' has no room today",
+        "chosen": "drop/defer",
+        "overruled": [
+          "productivity"
+        ],
+        "rationale": "no free window long enough after higher-ranked items",
+        "effect": "'Batch emails and messages' deferred"
+      }
+    ],
+    "proposals": [
+      {
+        "persona": "work",
+        "proposed_blocks": [
+          {
+            "start": "15:20",
+            "end": "15:35",
+            "title": "Reply to Prof. Lee (teams)",
+            "kind": "reply",
+            "task_id": null,
+            "reason": "high-urgency mention needs a prompt answer"
+          },
+          {
+            "start": "16:45",
+            "end": "17:25",
+            "title": "Finalize slide deck",
+            "kind": "task",
+            "task_id": "t1",
+            "reason": "priority 1, due 18:00"
+          },
+          {
+            "start": "17:25",
+            "end": "17:45",
+            "title": "Send meeting notes",
+            "kind": "task",
+            "task_id": "t2",
+            "reason": "priority 3"
+          }
+        ],
+        "priority_score": 8.0,
+        "warnings": [],
+        "non_negotiables": [
+          "answer urgent mention today",
+          "Finalize slide deck before 18:00"
+        ]
+      },
+      {
+        "persona": "productivity",
+        "proposed_blocks": [
+          {
+            "start": "16:45",
+            "end": "17:15",
+            "title": "Batch emails and messages",
+            "kind": "admin",
+            "task_id": null,
+            "reason": "one admin block limits context switching"
+          }
+        ],
+        "priority_score": 5.0,
+        "warnings": [],
+        "non_negotiables": []
+      },
+      {
+        "persona": "mental_health",
+        "proposed_blocks": [],
+        "priority_score": 4.0,
+        "warnings": [],
+        "non_negotiables": [
+          "hard stop at 18:00",
+          "recovery after long meeting runs"
+        ]
+      },
+      {
+        "persona": "physical_health",
+        "proposed_blocks": [],
+        "priority_score": 5.0,
+        "warnings": [],
+        "non_negotiables": [
+          "lunch in window"
+        ]
+      }
+    ],
+    "issues_before": [],
+    "issues_after": [],
+    "repair_passes": 0,
+    "fallback_used": false,
+    "fallback_log": [],
+    "repair_log": [],
+    "warnings": [],
+    "llm_calls": 5,
+    "generation_runtime_s": 0.026583700091578066,
+    "repair_runtime_s": 0.0010359999723732471
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "n1",
+    "source": "instagram",
+    "sender": "campus_events",
+    "urgency": "low",
+    "timestamp": "2026-12-01T06:30:00",
+    "summary": "New story from campus_events"
+  },
+  {
+    "id": "n2",
+    "source": "teams",
+    "sender": "Group chat",
+    "urgency": "low",
+    "timestamp": "2026-12-01T05:30:00",
+    "summary": "Lunch plans anyone?"
+  }
+]

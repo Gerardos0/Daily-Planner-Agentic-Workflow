@@ -1,0 +1,14 @@
+[
+  {
+    "id": "m1",
+    "title": "Quick sync",
+    "start": "11:00",
+    "end": "11:30"
+  },
+  {
+    "id": "m2",
+    "title": "Workshop",
+    "start": "15:00",
+    "end": "16:00"
+  }
+]

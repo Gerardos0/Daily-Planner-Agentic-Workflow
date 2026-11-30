@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark"><title>Daily Planner</title>
+  <link rel="stylesheet" href="/static/style.css?v=ui9">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#plan">Daily Planner</a><nav role="tablist" aria-label="Main navigation"><button role="tab" data-tab="plan" class="selected">Plan</button><button role="tab" data-tab="results">Results</button><button role="tab" data-tab="settings">Settings</button></nav></header>
+  <main>
+    <section id="plan" class="view active">
+      <div class="title-row"><div><p class="eyebrow" id="date-label">Your day</p><h1>Plan your day</h1></div><span id="mock-badge" class="badge">Mock</span></div>
+      <div class="controls"><label class="select-wrap"><span class="control-label">Scenario · sample day</span><select id="day-select" aria-label="Scenario, sample day and inputs"></select></label><div class="mode-control"><span class="control-label">Planning mode</span><div class="segments" aria-label="Planning mode"><button class="selected" data-mode="balanced">Balanced</button><button data-mode="deadline">Deadline</button></div></div></div>
+      <div class="chips" id="input-chips"></div>
+      <button id="plan-button" class="primary">Plan my day</button>
+      <div id="job-status" class="job-status" hidden><span id="job-stage">Planning</span><span class="progress-track"><i id="job-progress"></i></span><span id="job-time"></span><button id="cancel-job" class="secondary">Cancel</button></div>
+      <div id="message" class="message" role="status" hidden></div>
+      <div id="plan-toggle" class="segments plan-toggle" hidden><button class="selected" data-show="new">New</button><button data-show="changes">Changes</button></div>
+      <div id="schedule" class="schedule"><div class="empty">No plan yet</div></div>
+      <footer id="plan-footer" class="quiet"></footer>
+      <div class="actions"><button id="why-button" class="secondary" disabled>Why</button><button id="add-button" class="secondary">＋ Add</button><button id="replan-request-button" class="secondary" disabled>Replan</button></div>
+    </section>
+    <section id="results" class="view"><div class="title-row"><div><p class="eyebrow">Evaluation</p><h1>Results</h1></div><span id="results-mock" class="badge">Mock</span></div><div class="toolbar"><button id="benchmark-button" class="primary">Run benchmark</button><select id="bench-days" aria-label="Benchmark size"><option value="pilot">Pilot · 3 days</option><option value="all">All · 12 days</option></select></div><div id="bench-status" class="quiet"></div><div id="result-cards" class="result-cards"><p class="empty">No results yet</p></div><div class="chart-controls segments"><button data-chart="violations" class="selected">Violations</button><button data-chart="wellbeing">Well-being</button><button data-chart="coverage">Coverage</button><button data-chart="runtime">Runtime</button></div><div id="chart" class="chart"></div><button id="details-button" class="secondary" hidden>Details</button></section>
+    <section id="settings" class="view"><p class="eyebrow">Preferences</p><h1>Settings</h1><div class="group"><div class="setting-row"><span>Backend</span><div class="segments"><button data-backend="ollama">Ollama</button><button data-backend="mock">Mock</button></div><span id="ollama-dot" aria-label="Ollama status">●</span></div><label class="setting-row">Model<select id="model-select"></select></label><label class="setting-row">Seed<input id="seed-input" type="number" min="0" value="42"></label></div><p class="quiet">Daily Planner · 0.1.0</p></section>
+  </main>
+  <div id="sheet-backdrop" class="backdrop" hidden><section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title"><button id="sheet-close" class="close" aria-label="Close">×</button><h2 id="sheet-title"></h2><div id="sheet-body"></div></section></div>
+  <script src="/static/app.js?v=ui9" defer></script>
+</body></html>

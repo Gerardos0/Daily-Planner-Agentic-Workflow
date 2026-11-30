@@ -1,0 +1,38 @@
+[
+  {
+    "id": "m1",
+    "title": "Kickoff",
+    "start": "09:30",
+    "end": "10:30"
+  },
+  {
+    "id": "m2",
+    "title": "Training",
+    "start": "10:30",
+    "end": "12:00"
+  },
+  {
+    "id": "m3",
+    "title": "Team lunch meeting",
+    "start": "12:00",
+    "end": "13:00"
+  },
+  {
+    "id": "m4",
+    "title": "Customer demo",
+    "start": "14:00",
+    "end": "15:00"
+  },
+  {
+    "id": "m5",
+    "title": "Roadmap workshop",
+    "start": "15:00",
+    "end": "16:30"
+  },
+  {
+    "id": "m6",
+    "title": "All-hands",
+    "start": "16:30",
+    "end": "17:30"
+  }
+]

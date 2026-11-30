@@ -1,0 +1,40 @@
+{
+ "label": "single_prompt",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "16:00",
+   "end": "16:45",
+   "title": "Investigate flaky test",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "by priority"
+  },
+  {
+   "start": "16:45",
+   "end": "17:05",
+   "title": "Reply to release thread",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "by priority"
+  }
+ ],
+ "decisions": [],
+ "proposals": [],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 1,
+ "runtime_s": 0.004376400029286742,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "single_prompt",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 396,
+   "completion_tokens": 78
+  }
+ ]
+}

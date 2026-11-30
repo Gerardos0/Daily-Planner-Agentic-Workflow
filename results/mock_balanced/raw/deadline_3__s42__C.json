@@ -1,0 +1,250 @@
+{
+ "label": "council",
+ "mode": "balanced",
+ "blocks": [
+  {
+   "start": "11:30",
+   "end": "12:15",
+   "title": "Lunch",
+   "kind": "lunch",
+   "task_id": null,
+   "reason": "protect the meal window"
+  },
+  {
+   "start": "08:00",
+   "end": "09:30",
+   "title": "Draft rebuttal",
+   "kind": "task",
+   "task_id": "t2",
+   "reason": "priority 1, due 17:00"
+  },
+  {
+   "start": "14:30",
+   "end": "16:30",
+   "title": "Camera-ready paper",
+   "kind": "task",
+   "task_id": "t1",
+   "reason": "priority 1, due 15:00"
+  },
+  {
+   "start": "16:30",
+   "end": "16:45",
+   "title": "Email advisor",
+   "kind": "task",
+   "task_id": "t3",
+   "reason": "priority 2"
+  },
+  {
+   "start": "16:45",
+   "end": "17:15",
+   "title": "Batch emails and messages",
+   "kind": "admin",
+   "task_id": null,
+   "reason": "one admin block limits context switching"
+  },
+  {
+   "start": "17:15",
+   "end": "17:30",
+   "title": "Movement break",
+   "kind": "break",
+   "task_id": null,
+   "reason": "avoid long sedentary stretch"
+  }
+ ],
+ "decisions": [
+  {
+   "topic": "work 'Camera-ready paper' vs physical_health 'Lunch' at 11:30",
+   "chosen": "physical_health: 'Lunch' keeps 11:30-12:15",
+   "overruled": [
+    "work"
+   ],
+   "rationale": "balanced mode weights: physical_health x1.0 outranks work x1.0 for these blocks",
+   "effect": "'Camera-ready paper' moved 11:30->14:30"
+  },
+  {
+   "topic": "work 'Email advisor' vs work 'Camera-ready paper' at 14:30",
+   "chosen": "work: 'Camera-ready paper' keeps 14:30-16:30",
+   "overruled": [
+    "work"
+   ],
+   "rationale": "balanced mode weights: work x1.0 outranks work x1.0 for these blocks",
+   "effect": "'Email advisor' moved 14:30->16:30"
+  },
+  {
+   "topic": "'Deep work block' has no room today",
+   "chosen": "drop/defer",
+   "overruled": [
+    "productivity"
+   ],
+   "rationale": "no free window long enough after higher-ranked items",
+   "effect": "'Deep work block' deferred"
+  },
+  {
+   "topic": "productivity 'Batch emails and messages' vs work 'Camera-ready paper' at 16:00",
+   "chosen": "work: 'Camera-ready paper' keeps 14:30-16:30",
+   "overruled": [
+    "productivity"
+   ],
+   "rationale": "balanced mode weights: work x1.0 outranks productivity x1.0 for these blocks",
+   "effect": "'Batch emails and messages' moved 16:00->16:45"
+  },
+  {
+   "topic": "physical_health 'Movement break' vs work 'Camera-ready paper' at 15:00",
+   "chosen": "work: 'Camera-ready paper' keeps 14:30-16:30",
+   "overruled": [
+    "physical_health"
+   ],
+   "rationale": "balanced mode weights: work x1.0 outranks physical_health x1.0 for these blocks",
+   "effect": "'Movement break' moved 15:00->17:15"
+  }
+ ],
+ "proposals": [
+  {
+   "persona": "work",
+   "proposed_blocks": [
+    {
+     "start": "11:30",
+     "end": "13:30",
+     "title": "Camera-ready paper",
+     "kind": "task",
+     "task_id": "t1",
+     "reason": "priority 1, due 15:00"
+    },
+    {
+     "start": "08:00",
+     "end": "09:30",
+     "title": "Draft rebuttal",
+     "kind": "task",
+     "task_id": "t2",
+     "reason": "priority 1, due 17:00"
+    },
+    {
+     "start": "14:30",
+     "end": "14:45",
+     "title": "Email advisor",
+     "kind": "task",
+     "task_id": "t3",
+     "reason": "priority 2"
+    }
+   ],
+   "priority_score": 7.0,
+   "warnings": [],
+   "non_negotiables": [
+    "Camera-ready paper before 15:00",
+    "Draft rebuttal before 17:00"
+   ]
+  },
+  {
+   "persona": "productivity",
+   "proposed_blocks": [
+    {
+     "start": "14:30",
+     "end": "16:00",
+     "title": "Deep work block",
+     "kind": "focus",
+     "task_id": null,
+     "reason": "largest free window"
+    },
+    {
+     "start": "16:00",
+     "end": "16:30",
+     "title": "Batch emails and messages",
+     "kind": "admin",
+     "task_id": null,
+     "reason": "one admin block limits context switching"
+    }
+   ],
+   "priority_score": 5.0,
+   "warnings": [],
+   "non_negotiables": []
+  },
+  {
+   "persona": "mental_health",
+   "proposed_blocks": [],
+   "priority_score": 4.0,
+   "warnings": [],
+   "non_negotiables": [
+    "hard stop at 18:00",
+    "recovery after long meeting runs"
+   ]
+  },
+  {
+   "persona": "physical_health",
+   "proposed_blocks": [
+    {
+     "start": "11:30",
+     "end": "12:15",
+     "title": "Lunch",
+     "kind": "lunch",
+     "task_id": null,
+     "reason": "protect the meal window"
+    },
+    {
+     "start": "15:00",
+     "end": "15:15",
+     "title": "Movement break",
+     "kind": "break",
+     "task_id": null,
+     "reason": "avoid long sedentary stretch"
+    }
+   ],
+   "priority_score": 5.0,
+   "warnings": [],
+   "non_negotiables": [
+    "lunch in window"
+   ]
+  }
+ ],
+ "deferred_task_ids": [],
+ "parse_failed": false,
+ "llm_calls": 5,
+ "runtime_s": 0.01858039991930127,
+ "warnings": [],
+ "call_log": [
+  {
+   "role": "persona:work",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 449,
+   "completion_tokens": 137
+  },
+  {
+   "role": "persona:productivity",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 449,
+   "completion_tokens": 100
+  },
+  {
+   "role": "persona:mental_health",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 449,
+   "completion_tokens": 42
+  },
+  {
+   "role": "persona:physical_health",
+   "attempt": 0,
+   "seconds": 0.0,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 449,
+   "completion_tokens": 98
+  },
+  {
+   "role": "orchestrator",
+   "attempt": 0,
+   "seconds": 0.001,
+   "ok": true,
+   "error": null,
+   "prompt_tokens": 804,
+   "completion_tokens": 581
+  }
+ ]
+}

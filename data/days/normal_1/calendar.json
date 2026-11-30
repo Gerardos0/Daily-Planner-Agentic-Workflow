@@ -1,0 +1,14 @@
+[
+  {
+    "id": "m1",
+    "title": "Team standup",
+    "start": "09:30",
+    "end": "10:00"
+  },
+  {
+    "id": "m2",
+    "title": "Advisor meeting",
+    "start": "13:00",
+    "end": "14:00"
+  }
+]
